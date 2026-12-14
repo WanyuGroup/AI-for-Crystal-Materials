@@ -247,6 +247,10 @@ A curated collection of papers on **AI for crystalline materials**, covering rec
 | **EGMOF** |EGMOF: efficient generation of metal-organic frameworks using a hybrid diffusion-transformer architecture| Nature Communications, 2026 | [**Paper**](https://www.nature.com/articles/s41467-026-79640-0) · [**Code**](https://github.com/Yeonghun1675/EGMOF) |
 | **MatInvent** |Accelerating inverse materials design using generative diffusion models with reinforcement learning | Nature Machine Intelligence, 2026 | [**Paper**](https://www.nature.com/articles/s42256-026-01334-5) · [**Code**](https://github.com/schwallergroup/matinvent) |
 
+
+
+
+
 ### 2025
 
 | Method | Paper | Venue | Links |
@@ -534,7 +538,7 @@ A curated collection of papers on **AI for crystalline materials**, covering rec
 | - | Compact SO(3) Equivariant Atomistic Foundation Models via Structural Pruning | NeurIPS2026 | [**Paper**](https://openreview.net/forum?id=AJ8IWO0noE#discussion) · [**Code**](https://github.com/HPC-AI-Team/SO3-Pruning) |
 | **MICA** | MICA: Activation Checkpointing for Double-Backward Training of Machine Learning Interatomic Potentials | NeurIPS2026 | [**Paper**](https://openreview.net/forum?id=l01VgKyaZx#discussion) |
 | **Flux** | Flux: Online, Fine-Grained Data Scheduling for Training Machine Learning Interatomic Potentials | NeurIPS2026 | [**Paper**](https://openreview.net/forum?id=cTBlOIoXV7#discussion) |
-
+| **HotRelax** |High-order tensor neural network for iteration-free structure relaxation | Nature Communications, 2026 | [**Paper**](https://www.nature.com/articles/s41467-026-79929-0) · [**Code**](https://github.com/ShbYu/HotRelax) |
 
 ### 2025
 
