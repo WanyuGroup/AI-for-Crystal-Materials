@@ -539,6 +539,11 @@ A curated collection of papers on **AI for crystalline materials**, covering rec
 | **MICA** | MICA: Activation Checkpointing for Double-Backward Training of Machine Learning Interatomic Potentials | NeurIPS2026 | [**Paper**](https://openreview.net/forum?id=l01VgKyaZx#discussion) |
 | **Flux** | Flux: Online, Fine-Grained Data Scheduling for Training Machine Learning Interatomic Potentials | NeurIPS2026 | [**Paper**](https://openreview.net/forum?id=cTBlOIoXV7#discussion) |
 | **HotRelax** |High-order tensor neural network for iteration-free structure relaxation | Nature Communications, 2026 | [**Paper**](https://www.nature.com/articles/s41467-026-79929-0) · [**Code**](https://github.com/ShbYu/HotRelax) |
+| **MACE-MDP** |MACE-MDP: a general dipole and polarizability model for organic molecules and materials | Nature Communications, 2026 | [**Paper**](https://www.nature.com/articles/s41467-026-80460-5) · [**Code**](https://github.com/Nilsgoe/MACE-MDP) |
+| **QET** | A linear-scaling charge-aware foundation potential for atomistic simulations | Nature Computational Science, 2026 | [**Paper**](https://www.nature.com/articles/s43588-026-01074-x) · [**Code**](https://zenodo.org/records/22787755) |
+
+
+
 
 ### 2025
 
